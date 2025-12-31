@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Magic Christmas - Final Clean</title>
+    <title>С Новым 2026 годом!</title>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
@@ -74,7 +74,7 @@
             top: 80px;
             right: 15px;
             width: 200px;
-            height: 100px;
+            height: 150px;
             /* border: 2px solid rgba(255, 0, 0, 0.5); */
             transform: scaleX(-1);
             opacity: 1;
@@ -380,7 +380,7 @@
                 side: THREE.DoubleSide
             });
             starMesh = new THREE.Mesh(new THREE.PlaneGeometry(12, 12), bowMat);
-            starMesh.position.set(0, CONFIG.treeHeight / 2 + 2, 0);
+            starMesh.position.set(0, CONFIG.treeHeight / 2, 0);
             scene.add(starMesh);
 
 
